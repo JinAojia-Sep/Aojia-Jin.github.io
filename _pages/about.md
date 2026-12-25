@@ -1,6 +1,6 @@
 ---
-layout: about
-title: about
+layout: 1about
+title: 1about
 permalink: /
 subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
 
